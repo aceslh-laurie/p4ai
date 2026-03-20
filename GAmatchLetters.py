@@ -2,6 +2,7 @@
 # random string using Genetic Algorithm 
 
 import random 
+import numpy as np
 
 # Number of individuals in each generation 
 POPULATION_SIZE = 100
@@ -11,8 +12,6 @@ GENES = '''abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOP
 QRSTUVWXYZ 1234567890, .-;:_!"#%&/()=?@${[]}'''
 
 # Target string to be generated 
-#TARGET = "Computing and Intelligence 2"
-#TARGET = "Thinking machines" 
 TARGET = "Think"
 
 class Individual(object): 
@@ -94,6 +93,7 @@ def runGA():
 
 	found = False
 	population = [] 
+	mean_fitness = []
 
 	# create initial population 
 	for _ in range(POPULATION_SIZE): 
@@ -133,13 +133,13 @@ def runGA():
 		a = 5
 		chromep = population[0].chromosome
 		fitp = population[0].fitness
+		mean_fitness.append(np.mean(f))
 		#print(f"Gen {generation} chrome {chromep} fit {fitp}")
 		print(f"Gen {generation} chrome {population[0].chromosome} fit {population[0].fitness}")
 	
 		generation += 1
 
 	print(f"Gen at end {generation} chrome {population[0].chromosome} fit {population[0].fitness}")
-
 
 runGA()
 
