@@ -11,8 +11,8 @@ GENES = '''abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOP
 QRSTUVWXYZ 1234567890, .-;:_!"#%&/()=?@${[]}'''
 
 # Target string to be generated 
-#TARGET = "Computing and Intelligence"
-#TARGET = "Thinking machines"
+#TARGET = "Computing and Intelligence 2"
+#TARGET = "Thinking machines" 
 TARGET = "Think"
 
 class Individual(object): 
@@ -85,7 +85,7 @@ class Individual(object):
 		return fitness 
 
 # Driver code 
-def main(): 
+def runGA(): 
 	global POPULATION_SIZE 
 
 	#current generation 
@@ -140,17 +140,7 @@ def main():
 
 	print(f"Gen at end {generation} chrome {population[0].chromosome} fit {population[0].fitness}")
 
-#main()
 
-#global g
-g = []
+runGA()
 
-#main()
-#g.append(generation)
-
-for i in range (0,3):
-	main()
-	g.append(generation)
-
-print(f"g {g}")
 
