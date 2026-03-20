@@ -1,6 +1,5 @@
 # Python3 program to create target string, starting from 
 # random string using Genetic Algorithm 
-# https://www.geeksforgeeks.org/genetic-algorithms/
 
 import random 
 
@@ -12,8 +11,7 @@ GENES = '''abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOP
 QRSTUVWXYZ 1234567890, .-;:_!"#%&/()=?@${[]}'''
 
 # Target string to be generated 
-#TARGET = "I love GeeksforGeeks"
-#TARGET = "Computing Machinery and Intelligence"
+#TARGET = "Computing and Intelligence"
 #TARGET = "Thinking machines"
 TARGET = "Think"
 
@@ -76,7 +74,7 @@ class Individual(object):
 
 	def cal_fitness(self): 
 		''' 
-		Calculate fitness score, it is the number of 
+		Calculate fitness score: the number of 
 		characters in string which differ from target 
 		string. 
 		'''
@@ -137,22 +135,10 @@ def main():
 		fitp = population[0].fitness
 		#print(f"Gen {generation} chrome {chromep} fit {fitp}")
 		print(f"Gen {generation} chrome {population[0].chromosome} fit {population[0].fitness}")
-	    
-		#print("Generation: {}\tString: {}\tFitness: {}".\ 
-	#		format(generation, 
-	#		"".join(population[0].chromosome), 
-	#		population[0].fitness)) 
-
+	
 		generation += 1
 
-	
-
-      #print(f"Gen {generation} chrome {population[0].chromosome} fit {population[0].fitness}")
 	print(f"Gen at end {generation} chrome {population[0].chromosome} fit {population[0].fitness}")
-    #print("Generation: {}\tString: {}\tFitness: {}".\ 
-#		format(generation, 
-#		"".join(population[0].chromosome), 
-#		population[0].fitness)) 
 
 #main()
 
@@ -167,16 +153,4 @@ for i in range (0,3):
 	g.append(generation)
 
 print(f"g {g}")
-#c = Individual()
 
-#if __name__ == '__main__':
-#	for i in range (0, 2): 
-#	  main()
-	 #print("hello")
-
-#for i in range (0, 2): 
- #   if __name__ == '__main__': 
- #	   main()
-		 
-  	   
-#	g.append(generation) 
