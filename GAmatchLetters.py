@@ -2,7 +2,6 @@
 # random string using Genetic Algorithm 
 
 import random 
-import numpy as np
 
 # Number of individuals in each generation 
 POPULATION_SIZE = 100
@@ -133,7 +132,7 @@ def runGA():
 		a = 5
 		chromep = population[0].chromosome
 		fitp = population[0].fitness
-		mean_fitness.append(np.mean(f))
+
 		#print(f"Gen {generation} chrome {chromep} fit {fitp}")
 		print(f"Gen {generation} chrome {population[0].chromosome} fit {population[0].fitness}")
 	
